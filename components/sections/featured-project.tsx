@@ -9,13 +9,11 @@ import { StoreDownload } from "@/components/work/store-download";
 import { featuredCaseStudy } from "@/content/case-studies";
 import { primaryCta } from "@/lib/site";
 
-const appName = "Suskii Errands";
-
 /** Home page spotlight for the latest project: film, facts, screens and download. */
 export function FeaturedProject() {
   const study = featuredCaseStudy;
   if (!study?.media) return null;
-  const { media, download } = study;
+  const { media, download, appName } = study;
 
   return (
     <section id="latest-launch" className="scroll-mt-24 border-t border-line py-section">
@@ -23,7 +21,7 @@ export function FeaturedProject() {
         <Reveal>
           <SectionHeader
             eyebrow="Latest launch"
-            title="From idea to the Play Store: Suskii Errands"
+            title={`${appName}, from idea to the Play Store`}
             lead="A two-sided errands marketplace with AI, live tracking and safety built into every job. We designed, built and launched it, and it's in people's hands now."
           />
         </Reveal>
@@ -65,7 +63,7 @@ export function FeaturedProject() {
             <div>
               <p className="text-lead text-muted">
                 Hiring a stranger for an errand should feel as safe as ordering a ride. Suskii
-                Errands puts verified providers, fair offers, live tracking and one-tap SOS in a
+                puts verified providers, fair offers, live tracking and one-tap SOS in a
                 single app, for the customer and the provider.
               </p>
               {study.facts ? (
@@ -93,7 +91,7 @@ export function FeaturedProject() {
             <Reveal>
               <div className="rounded-lg border border-line bg-surface p-6 sm:p-8">
                 <p className="eyebrow">Try it yourself</p>
-                <p className="mt-3 text-h3">Download Suskii Errands</p>
+                <p className="mt-3 text-h3">Download {appName}</p>
                 <p className="mt-2 text-muted">
                   Scan the code with your phone camera, or tap the button on Android.
                 </p>

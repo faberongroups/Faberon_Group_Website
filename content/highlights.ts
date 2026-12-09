@@ -17,7 +17,7 @@ const suskiiMesh = [
 export const highlightCards: WarpCard[] = [
   {
     // Latest launch, shown as the app itself.
-    title: "Latest launch\nSuskii Errands",
+    title: "Latest launch\nSuskii: Errands & Meet",
     value: "",
     footer: "Live now on Google Play",
     screen: `${suskii}/light-1-home.webp`,
@@ -51,7 +51,7 @@ export const highlightCards: WarpCard[] = [
   },
   {
     // The same launch, as the errand it delivers.
-    title: "Suskii Errands\nErrands, one tap away",
+    title: "Suskii: Errands & Meet\nErrands, one tap away",
     value: "",
     footer: "Built and launched by Faberon",
     image: `${suskii}/hero.webp`,
@@ -62,7 +62,7 @@ export const highlightCards: WarpCard[] = [
   },
   {
     // The launch in numbers: the app's own category count (see content/case-studies.ts).
-    title: "Suskii Errands\nby the numbers",
+    title: "Suskii: Errands & Meet\nby the numbers",
     value: "20",
     unit: "+",
     footer: "Service categories, live on Play",
