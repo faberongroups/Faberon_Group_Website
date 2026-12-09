@@ -36,7 +36,7 @@ export type PublishedApp = {
 export const apps: PublishedApp[] = [
   {
     slug: "suskii-errands",
-    name: "Suskii Errands",
+    name: "Suskii: Errands & Meet",
     shortDescription: "Errands, shopping and deliveries by verified providers near you.",
     android: {
       packageName: "com.suskiierrands.app",
@@ -47,7 +47,7 @@ export const apps: PublishedApp[] = [
     hasSubscriptions: false,
     // Matches the app's privacy manifest and store answers (Suskii_Errands_Mobile/docs/store).
     dataNotes:
-      "Suskii Errands connects people who need errands done with verified providers nearby. To run it we process your name, email address, phone number and addresses; your precise location while you post or run an errand, for matching, live tracking and trip sharing; the photos and messages you add to errands and chats; your errand and payment records; and, for providers, a government ID number for identity checks. Crash reports, where enabled, carry no personal details. We don't use your data for advertising or tracking, and we don't sell it. In the app, Settings > Delete account schedules deletion 30 days later, and signing back in before then cancels it. You can also export your data from Settings.",
+      "Suskii: Errands & Meet connects people who need errands done with verified providers nearby. To run it we process your name, email address, phone number and addresses; your precise location while you post or run an errand, for matching, live tracking and trip sharing; the photos and messages you add to errands and chats; your errand and payment records; and, for providers, a government ID number for identity checks. Crash reports, where enabled, carry no personal details. We don't use your data for advertising or tracking, and we don't sell it. In the app, Settings > Delete account schedules deletion 30 days later, and signing back in before then cancels it. You can also export your data from Settings.",
   },
 ];
 

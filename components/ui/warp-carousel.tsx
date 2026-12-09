@@ -1604,7 +1604,12 @@ export function WarpCarousel({
         }}
       >
         {front
-          ? `${front.title.replace("\n", " ")}: ${front.value}${front.unit || ""}. ${front.footer || ""}`
+          ? [
+              front.value ? `${front.title.replace("\n", " ")}: ${front.value}${front.unit || ""}` : front.title.replace("\n", ", "),
+              front.footer,
+            ]
+              .filter(Boolean)
+              .join(". ")
           : ""}
       </div>
     </div>

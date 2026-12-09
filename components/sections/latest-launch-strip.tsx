@@ -3,12 +3,11 @@ import Link from "next/link";
 import { StoreButton, StoreQr } from "@/components/work/store-download";
 import { featuredCaseStudy } from "@/content/case-studies";
 
-const appName = "Suskii Errands";
-
 /** The newest project, pinned under the hero highlights with its download link and QR code. */
 export function LatestLaunchStrip() {
   const study = featuredCaseStudy;
   if (!study?.download) return null;
+  const { appName } = study;
 
   return (
     <div className="flex flex-col gap-5 border-t border-line-strong bg-surface p-5 sm:flex-row sm:items-center">

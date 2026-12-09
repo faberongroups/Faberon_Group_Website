@@ -33,15 +33,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-/** The app's name: the part of the title before the colon. */
-function appNameOf(title: string) {
-  return title.split(":")[0]?.trim() || title;
-}
-
 export default async function CaseStudyPage({ params }: Props) {
   const study = getCaseStudy((await params).slug);
   if (!features.work || !study) notFound();
-  const appName = appNameOf(study.title);
+  const { appName } = study;
   const { media, download } = study;
 
   return (

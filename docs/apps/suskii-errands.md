@@ -38,7 +38,7 @@ Before adding payments:
 
 | Field                      | Text                                                             |
 | -------------------------- | ---------------------------------------------------------------- |
-| App name (30)              | Suskii Errands                                                   |
+| App name (30)              | Suskii : Errands & Meet                                          |
 | Short description (80)     | Errands, shopping and deliveries by verified providers near you. |
 | Category                   | Lifestyle                                                        |
 | Developer name             | Faberon Group Technologies Limited (comes from the account)      |
@@ -75,7 +75,7 @@ Your account, your data: you can export your data or delete your account at any 
 
 | Field                        | Text                                                                                                 |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Name (30)                    | Suskii Errands                                                                                       |
+| Name (30)                    | Suskii : Errands & Meet                                                                              |
 | Subtitle (30)                | Errands by verified providers                                                                        |
 | Promotional text (170)       | Post an errand, compare offers from verified providers near you, and follow the job until it's done. |
 | Keywords (100)               | errands,delivery,shopping,pickup,courier,queue,runner,lagos,abuja,nigeria,tasks,dispatch             |

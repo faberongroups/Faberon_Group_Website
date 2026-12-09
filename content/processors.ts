@@ -6,7 +6,7 @@ export const processors: Processor[] = [
   { name: "Vercel", purpose: "website hosting" },
   { name: "Resend", purpose: "delivering form emails" },
   { name: "Zoho", purpose: "business email" },
-  { name: "Supabase", purpose: "app accounts and data in Suskii Errands" },
+  { name: "Supabase", purpose: "app accounts and data in Suskii: Errands & Meet" },
   { name: "Sentry", purpose: "app crash reports, where enabled" },
   { name: "Cal.com", purpose: "booking where it's enabled" },
   { name: "Apple and Google", purpose: "app distribution" },

@@ -22,6 +22,8 @@ export type CaseStudyMedia = {
 
 export type CaseStudy = {
   slug: string;
+  /** The product's name as shown on its store listing. */
+  appName: string;
   title: string;
   client: string; // Use a description such as "A logistics company" if the name can't be public.
   summary: string;
@@ -47,8 +49,9 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "suskii-errands",
-    title: "Suskii Errands: a city's errands, one tap away",
-    client: "Suskii Errands · our own product",
+    appName: "Suskii: Errands & Meet",
+    title: "Suskii: Errands & Meet puts a city's errands one tap away",
+    client: "Suskii: Errands & Meet · our own product",
     service: "Mobile apps · AI · Cloud",
     tagline: "Post an errand, compare offers from verified providers nearby, and watch it get done.",
     summary:
@@ -57,7 +60,7 @@ export const caseStudies: CaseStudy[] = [
     challenge:
       "Getting everyday things done in a busy city eats hours: the grocery run, the parcel across town, the queue at the bank. Help exists, but finding someone you can trust, agreeing a fair price and knowing the job is really done usually means phone calls, guesswork and risk. The brief was a marketplace that makes hiring a stranger for an errand feel as safe and simple as ordering a ride, for both sides of the deal.",
     solution:
-      "We built Suskii Errands as a single Flutter app with two modes: customers post errands and compare offers, while providers switch to provider mode to find nearby jobs and send offers. An AI assistant, Ask Suskii, turns a rough request into a clear job. Safety runs through the whole flow: ID checks before a provider's first job, a handover PIN that confirms the right person collected and delivered, live trip tracking and one-tap SOS. Behind it sits a Supabase backend with access rules enforced in the database on every table, encryption of sensitive fields and an audit log of staff access, plus Next.js web surfaces and infrastructure kept as code.",
+      "We built Suskii as a single Flutter app with two modes: customers post errands and compare offers, while providers switch to provider mode to find nearby jobs and send offers. An AI assistant, Ask Suskii, turns a rough request into a clear job. Safety runs through the whole flow: ID checks before a provider's first job, a handover PIN that confirms the right person collected and delivered, live trip tracking and one-tap SOS. Behind it sits a Supabase backend with access rules enforced in the database on every table, encryption of sensitive fields and an audit log of staff access, plus Next.js web surfaces and infrastructure kept as code.",
     outcomes: [
       "Live in production on Google Play, published by Faberon Group Technologies Limited.",
       "One app serves both customers and providers, with a mode switch instead of two separate apps.",
@@ -116,7 +119,7 @@ export const caseStudies: CaseStudy[] = [
       screens: [
         {
           src: "/work/suskii-errands/light-1-home.webp",
-          alt: "Suskii Errands home screen with Ask Suskii, Suskii Meet and New request buttons above service categories.",
+          alt: "Suskii: Errands & Meet home screen with Ask Suskii, Suskii Meet and New request buttons above service categories.",
           caption: "Ask for anything",
         },
         {
