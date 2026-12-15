@@ -12,6 +12,13 @@ const suskiiMesh = [
   "#120302",
 ];
 
+// The other published apps (see config/apps.ts). Icons and screens come from each app's
+// own repo or its Google Play listing.
+const grocery = "/work/grocery-companion";
+const food = "/work/food-omniscan";
+const ezike = "/work/ezike-oba";
+const dose = "/work/dosealert";
+
 // Hero highlight cards. Figures are only those already stated on the site.
 // Keep the count odd: autoplay turns two cards at a time, so an even count would skip half of them.
 export const highlightCards: WarpCard[] = [
@@ -24,6 +31,15 @@ export const highlightCards: WarpCard[] = [
     icon: `${suskii}/icon.webp`,
     glow: "#e2401c",
     mesh: suskiiMesh,
+  },
+  {
+    title: "Grocery Companion\nShopping, shared at home",
+    value: "",
+    footer: "Live now on Google Play",
+    screen: `${grocery}/screen-1-list.webp`,
+    icon: `${grocery}/icon.webp`,
+    glow: "#3fa45c",
+    mesh: ["#06160d", "#0f3320", "#1f5c38", "#2f7a4a", "#7fbf5a", "#1f5c38", "#0f3320", "#040d08"],
   },
   {
     title: "Years building\nproduction systems",
@@ -50,6 +66,15 @@ export const highlightCards: WarpCard[] = [
     ],
   },
   {
+    title: "Food omniScan\nKnow what's inside",
+    value: "",
+    footer: "Live now on Google Play",
+    screen: `${food}/screen-1-home.webp`,
+    icon: `${food}/icon.webp`,
+    glow: "#16b02e",
+    mesh: ["#021a06", "#04330c", "#077a18", "#0aa822", "#3cc24f", "#077a18", "#04330c", "#010d03"],
+  },
+  {
     // The same launch, as the errand it delivers.
     title: "Suskii: Errands & Meet\nErrands, one tap away",
     value: "",
@@ -59,6 +84,16 @@ export const highlightCards: WarpCard[] = [
     icon: `${suskii}/icon.webp`,
     glow: "#e2401c",
     mesh: suskiiMesh,
+  },
+  {
+    // Ezike Oba's own app art, shown full bleed.
+    title: "Ezike Oba\nIgbo-Eze North, online",
+    value: "",
+    footer: "Live now on Google Play",
+    image: `${ezike}/hero.webp`,
+    imageFocus: [0.45, 0.55],
+    glow: "#e0a23a",
+    mesh: ["#0b0d1a", "#1a1d33", "#3a2a12", "#c98a2b", "#1a1d33", "#07080f"],
   },
   {
     // The launch in numbers: the app's own category count (see content/case-studies.ts).
@@ -71,6 +106,20 @@ export const highlightCards: WarpCard[] = [
     accent: "#ffb27a",
     glow: "#e2401c",
     mesh: suskiiMesh,
+  },
+  {
+    // DoseAlert is in testing, not yet public on Google Play. The figure is from its
+    // privacy notes in config/apps.ts: medication data stays in a local database on the phone.
+    title: "DoseAlert: Med Schedule\nMedication data on your phone",
+    value: "100",
+    unit: "%",
+    footer: "Coming soon to Google Play",
+    detail: "ring",
+    icon: `${dose}/icon.webp`,
+    numeral: ["#f0fbf8", "#7fe0c4"],
+    accent: "#7fe0c4",
+    glow: "#1fa38a",
+    mesh: ["#021515", "#05302f", "#08484a", "#0f6b66", "#1f8a5a", "#08484a", "#05302f", "#010b0b"],
   },
   {
     title: "Projects\ndelivered",
