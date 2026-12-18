@@ -10,7 +10,7 @@ Branch: `feat/developer-account-readiness`. Rollout stage 1 only (the domain is 
 - Identity: `lib/site.ts` holds the name, address, phone and email. Literal "Faberon Group" strings remain in some metadata and FAQ copy, and the legal name in the leadership bio.
 - "Website" after the description field is the honeypot: offscreen wrapper with `aria-hidden`, but it still has a visible-to-text `<label>`. The server silently accepts and drops filled submissions.
 - Forms: every field is required on the server; no field shows a required marker. Server errors are not tied to fields.
-- Stats "3+ years" and "20+ projects" are in the founder's own Leadership profile.
+- Stats "8+ years" and "20+ projects" are in the founder's own Leadership profile.
 - Service mockups (`components/sections/service-illustrations.tsx`) show fictional data with no Sample tag. The agent panel uses `agent run · sample`.
 - A branded 404 exists. Testimonials is linked in nav, footer and sitemap with no quotes. No /support or /delete-account. Privacy has `#delete-account`.
 

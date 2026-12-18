@@ -70,7 +70,7 @@ Ask Claude to add the app to `config/apps.ts`. The support page, deletion page, 
 
 - Have a lawyer review the Privacy Policy and Terms.
 - Decide how long server logs are kept, and add it to the Privacy Policy.
-- Decide whether the home page highlights ("3" years, "20" projects) should say they are the founder's own track record.
+- Decide whether the home page highlights ("8" years, "20" projects) should say they are the founder's own track record.
 - Google Search Console: done (1 December 2026) under info@faberongroups.com. Two verified properties: https://faberongroups.com/ (HTML tag, from `GOOGLE_SITE_VERIFICATION` in Vercel) and the Domain property faberongroups.com (TXT record at Namecheap). Keep both the env var and the TXT record. Sitemap submitted to both (19 pages).
 - Optional: a Cal.com booking link (`NEXT_PUBLIC_BOOKING_URL`), Plausible analytics.
 - The AI chat assistant (Phase 2 in UPGRADE_PLAN.md) needs an Anthropic API key when you want it.
