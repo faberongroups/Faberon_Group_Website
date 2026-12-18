@@ -78,7 +78,7 @@ export const company: CompanyConfig = {
   socials: [{ label: "TikTok", href: "https://www.tiktok.com/@faberon_group" }],
   // These describe the founder's own track record and are shown in his profile.
   stats: [
-    { value: "3+", label: "Years building production systems", attribution: "founder" },
+    { value: "8", label: "Years building production systems", attribution: "founder" },
     { value: "20+", label: "Projects delivered", attribution: "founder" },
   ],
   supportResponseTime: null,

@@ -43,8 +43,7 @@ export const highlightCards: WarpCard[] = [
   },
   {
     title: "Years building\nproduction systems",
-    value: "3",
-    unit: "+",
+    value: "8",
     footer: "AI, data and software",
     detail: "ring",
     numeral: ["#f3f1e4", "#d5a63a"],
