@@ -43,7 +43,7 @@ export const leaders: Leader[] = [
     ],
     links: [
       { label: "Portfolio", href: "https://www.idokohubert.com" },
-      { label: "LinkedIn", href: "https://www.linkedin.com/in/hubert-idoko-47b817342" },
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/hubert-idoko-3b3901455" },
       { label: "GitHub", href: "https://github.com/Hubert24hrs" },
     ],
   },
